@@ -1,71 +1,134 @@
-# Getting Started with Create React App
+# UsePopcorn
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based movie collection and review application built to understand API integration, data fetching, and React hooks.
 
-## Available Scripts
+This project focuses on learning how React applications communicate with external APIs, manage asynchronous data, and build dynamic user interfaces using hooks and state management.
 
-In the project directory, you can run:
+The application allows users to search for movies, view movie details, and maintain a personal rated movie collection.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Search movies using external API
+- Dynamic movie data fetching
+- Personal movie rating system
+- Movie review and collection management
+- Interactive and responsive UI
+- Real-time search functionality
+- React hooks-based architecture
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Tech Stack
 
-### `npm run build`
+- React
+- JavaScript
+- HTML
+- CSS
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### APIs
+- Movie Database API
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Purpose of the Project
 
-### `npm run eject`
+This project was built to strengthen understanding of:
+- API integration in React
+- Fetching asynchronous data
+- React hooks
+- State management
+- Dynamic rendering
+- User interaction handling
+- Building data-driven frontend applications
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## How It Works
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```text
+User Searches Movie
+        ↓
+React Fetches Data From API
+        ↓
+Movie Results Render Dynamically
+        ↓
+User Rates & Reviews Movies
+        ↓
+Personal Collection Updated
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## Installation
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Clone the repository:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+git clone https://github.com/your-username/UsePopcorn.git
+```
 
-### Code Splitting
+Move into the project directory:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+cd UsePopcorn
+```
 
-### Analyzing the Bundle Size
+Install dependencies:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npm install
+```
 
-### Making a Progressive Web App
+Run the development server:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+npm start
+```
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Project Structure
 
-### Deployment
+```text
+src/
+│
+├── components/
+├── hooks/
+├── services/
+├── App.js
+├── index.js
+└── styles/
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## Learning Outcomes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# Use-Popcorn
+This project helped me understand:
+- API integration in React
+- Custom and built-in hooks
+- Asynchronous JavaScript
+- Fetch requests and data handling
+- Dynamic UI rendering
+- Managing application state
+- Building interactive SPAs
+
+---
+
+## Future Improvements
+
+- Authentication system
+- Watchlist functionality
+- Persistent local storage
+- Advanced filtering
+- Movie recommendations
+- Backend integration
+- Dark mode support
+
+---
+
+## License
+
+This project is open-source and available under the MIT License.
